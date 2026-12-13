@@ -1,0 +1,31 @@
+{
+  "title": "Five Record Quaternary Hermitian Self-Orthogonal Linear Codes Improving Open Dual-Distance and CRSS Stabilizer Bounds",
+  "upload_type": "software",
+  "description": "Five explicit GF(4)-linear Hermitian self-orthogonal quasi-cyclic, bordered quasi-cyclic, and omega-quasi-twisted codes ([33,11,14]_4, [34,11,14]_4, [36,9,18]_4, [55,11,28]_4, and [90,15,44]_4) with exact Hermitian dual minimum distances 7, 7, 6, 6, and 7, strictly improving five open lower bounds in Markus Grassl's codetables.de CRSS stabilizer tables ([[33,11,7]]_2, [[34,12,7]]_2, [[36,18,6]]_2, [[55,33,6]]_2, and [[90,60,7]]_2), with exact weight enumerators, MacWilliams verification, and independent Python and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "coding theory",
+    "Hermitian self-orthogonal codes",
+    "GF(4)",
+    "quasi-cyclic codes",
+    "quasi-twisted codes",
+    "dual distance",
+    "MacWilliams identity",
+    "CRSS stabilizer codes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-hermitian-self-orthogonal-codes-gf4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

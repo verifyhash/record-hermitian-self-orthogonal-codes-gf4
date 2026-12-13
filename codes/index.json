@@ -1,0 +1,749 @@
+{
+  "schema_version": "1.0",
+  "field": "GF(4) = F_2[w]/(w^2 + w + 1)",
+  "encoding": {
+    "0": "0",
+    "1": "1",
+    "2": "w",
+    "3": "w^2"
+  },
+  "inner_product": "Hermitian: <u, v>_H = sum_i u_i * v_i^2",
+  "reference_database": "Markus Grassl, Bounds on the minimum distance of linear codes and quantum codes (codetables.de, accessed 2026-12-13)",
+  "codes": [
+    {
+      "id": "hso_33_11_dperp7",
+      "file": "codes/hso_33_11_dperp7.txt",
+      "n": 33,
+      "k_hso": 11,
+      "k_dual": 22,
+      "k_crss": 11,
+      "d_primal": 14,
+      "A_d_primal": 330,
+      "d_dual": 7,
+      "A_d_dual": 2442,
+      "pure": true,
+      "l": 3,
+      "m": 11,
+      "twist": 1,
+      "twist_symbol": "1",
+      "border": 0,
+      "structure": "1-generator quasi-cyclic (l=3, m=11, twist=1)",
+      "generator_polys_int": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          3,
+          2,
+          0,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          0,
+          0,
+          3,
+          2,
+          3,
+          0
+        ]
+      ],
+      "generator_polys_str": [
+        "1",
+        "w^2 + w^2*x^2 + w*x^3 + w^2*x^4 + w*x^5 + x^7 + w*x^8 + w^2*x^9 + w*x^10",
+        "1 + w*x + x^2 + w*x^3 + w*x^4 + w^2*x^7 + w*x^8 + w^2*x^9"
+      ],
+      "dual_witness_support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          24,
+          3
+        ]
+      ],
+      "primal_weight_enumerator": {
+        "0": 1,
+        "14": 330,
+        "16": 5511,
+        "18": 47652,
+        "20": 225456,
+        "22": 686568,
+        "24": 1246410,
+        "26": 1230108,
+        "28": 616440,
+        "30": 129294,
+        "32": 6534
+      },
+      "dual_low_weights": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 2442,
+        "8": 22704,
+        "9": 179850,
+        "10": 1300992
+      },
+      "prior_codetables_lb": 6,
+      "prior_codetables_ub": 8,
+      "prior_codetables_modified": "2005-06-29",
+      "prior_codetables_url": "https://www.codetables.de/QECC/QECC.php?q=4&n=33&k=11"
+    },
+    {
+      "id": "hso_34_11_dperp7",
+      "file": "codes/hso_34_11_dperp7.txt",
+      "n": 34,
+      "k_hso": 11,
+      "k_dual": 23,
+      "k_crss": 12,
+      "d_primal": 14,
+      "A_d_primal": 33,
+      "d_dual": 7,
+      "A_d_dual": 2673,
+      "pure": true,
+      "l": 3,
+      "m": 11,
+      "twist": 1,
+      "twist_symbol": "1",
+      "border": 1,
+      "structure": "1-generator bordered quasi-cyclic (l=3, m=11, twist=1, border=1)",
+      "generator_polys_int": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0,
+          3,
+          0,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          2,
+          2,
+          3,
+          2
+        ]
+      ],
+      "generator_polys_str": [
+        "1",
+        "x + w*x^2 + w*x^3 + x^4 + w^2*x^6 + x^8 + w^2*x^9 + w^2*x^10",
+        "w^2 + x^4 + x^5 + w^2*x^6 + w*x^7 + w*x^8 + w^2*x^9 + w*x^10"
+      ],
+      "dual_witness_support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          33,
+          1
+        ]
+      ],
+      "primal_weight_enumerator": {
+        "0": 1,
+        "14": 33,
+        "16": 2574,
+        "18": 25839,
+        "20": 137346,
+        "22": 484044,
+        "24": 1060026,
+        "26": 1309704,
+        "28": 871398,
+        "30": 273867,
+        "32": 29007,
+        "34": 465
+      },
+      "dual_low_weights": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 2673,
+        "8": 30327,
+        "9": 246807,
+        "10": 1843677
+      },
+      "prior_codetables_lb": 6,
+      "prior_codetables_ub": 8,
+      "prior_codetables_modified": "2005-06-29",
+      "prior_codetables_url": "https://www.codetables.de/QECC/QECC.php?q=4&n=34&k=12"
+    },
+    {
+      "id": "hso_36_9_dperp6",
+      "file": "codes/hso_36_9_dperp6.txt",
+      "n": 36,
+      "k_hso": 9,
+      "k_dual": 27,
+      "k_crss": 18,
+      "d_primal": 18,
+      "A_d_primal": 216,
+      "d_dual": 6,
+      "A_d_dual": 6705,
+      "pure": true,
+      "l": 4,
+      "m": 9,
+      "twist": 1,
+      "twist_symbol": "1",
+      "border": 0,
+      "structure": "1-generator quasi-cyclic (l=4, m=9, twist=1)",
+      "generator_polys_int": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          3,
+          2
+        ]
+      ],
+      "generator_polys_str": [
+        "1",
+        "w + w^2*x + w^2*x^4 + x^5 + x^7",
+        "1 + w*x + w^2*x^2 + x^5 + w^2*x^8",
+        "w + x + w*x^2 + w*x^3 + x^4 + x^5 + x^6 + w^2*x^7 + w*x^8"
+      ],
+      "dual_witness_support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          23,
+          2
+        ]
+      ],
+      "primal_weight_enumerator": {
+        "0": 1,
+        "18": 216,
+        "20": 3078,
+        "22": 13932,
+        "24": 38457,
+        "26": 70902,
+        "28": 77679,
+        "30": 45072,
+        "32": 11718,
+        "34": 918,
+        "36": 171
+      },
+      "dual_low_weights": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 6705,
+        "7": 65934,
+        "8": 777951,
+        "9": 7001532,
+        "10": 57401757
+      },
+      "prior_codetables_lb": 5,
+      "prior_codetables_ub": 7,
+      "prior_codetables_modified": "2006-04-06",
+      "prior_codetables_url": "https://www.codetables.de/QECC/QECC.php?q=4&n=36&k=18"
+    },
+    {
+      "id": "hso_55_11_dperp6",
+      "file": "codes/hso_55_11_dperp6.txt",
+      "n": 55,
+      "k_hso": 11,
+      "k_dual": 44,
+      "k_crss": 33,
+      "d_primal": 28,
+      "A_d_primal": 462,
+      "d_dual": 6,
+      "A_d_dual": 5280,
+      "pure": true,
+      "l": 5,
+      "m": 11,
+      "twist": 1,
+      "twist_symbol": "1",
+      "border": 0,
+      "structure": "1-generator quasi-cyclic (l=5, m=11, twist=1)",
+      "generator_polys_int": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          1,
+          0,
+          1,
+          0,
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3,
+          0,
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          0,
+          0,
+          2,
+          3,
+          1,
+          3,
+          2,
+          2
+        ]
+      ],
+      "generator_polys_str": [
+        "1",
+        "w^2*x + w^2*x^2 + x^4 + x^6 + w^2*x^8 + w*x^9 + w*x^10",
+        "x + w*x^2 + w*x^5 + x^6 + x^10",
+        "w + w*x + w^2*x^2 + w*x^3 + w^2*x^4 + w^2*x^5 + w^2*x^6 + x^8 + w^2*x^9 + x^10",
+        "1 + w^2*x + x^2 + w*x^5 + w^2*x^6 + x^7 + w^2*x^8 + w*x^9 + w*x^10"
+      ],
+      "dual_witness_support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "primal_weight_enumerator": {
+        "0": 1,
+        "28": 462,
+        "30": 3894,
+        "32": 23067,
+        "34": 89826,
+        "36": 276771,
+        "38": 590007,
+        "40": 933306,
+        "42": 1029138,
+        "44": 763986,
+        "46": 362274,
+        "48": 104346,
+        "50": 15708,
+        "52": 1485,
+        "54": 33
+      },
+      "dual_low_weights": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 5280,
+        "7": 104676,
+        "8": 1907400,
+        "9": 29832594,
+        "10": 411836766
+      },
+      "prior_codetables_lb": 5,
+      "prior_codetables_ub": 8,
+      "prior_codetables_modified": "2006-04-03",
+      "prior_codetables_url": "https://www.codetables.de/QECC/QECC.php?q=4&n=55&k=33"
+    },
+    {
+      "id": "hso_90_15_dperp7",
+      "file": "codes/hso_90_15_dperp7.txt",
+      "n": 90,
+      "k_hso": 15,
+      "k_dual": 75,
+      "k_crss": 60,
+      "d_primal": 44,
+      "A_d_primal": 90,
+      "d_dual": 7,
+      "A_d_dual": 15795,
+      "pure": true,
+      "l": 6,
+      "m": 15,
+      "twist": 2,
+      "twist_symbol": "w",
+      "border": 0,
+      "structure": "1-generator omega-quasi-twisted (l=6, m=15, twist=w)",
+      "generator_polys_int": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          3,
+          0,
+          3,
+          3,
+          0,
+          2,
+          3,
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          3,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          3,
+          0,
+          3,
+          3,
+          2
+        ]
+      ],
+      "generator_polys_str": [
+        "1",
+        "w^2 + w*x + x^2 + w*x^3 + x^5 + x^6 + x^7 + w*x^8 + w*x^9 + x^10 + x^12 + w*x^13 + w*x^14",
+        "w*x + x^2 + w^2*x^3 + x^4 + w*x^5 + w*x^6 + x^10 + w*x^11 + w*x^12",
+        "w^2 + w*x + x^2 + x^3 + x^4 + x^6 + w*x^7 + x^9 + x^11 + w*x^12 + x^13 + w^2*x^14",
+        "1 + w*x + x^2 + w^2*x^4 + w^2*x^6 + w^2*x^7 + w*x^9 + w^2*x^10 + w*x^12 + x^13 + w*x^14",
+        "w + x + x^2 + w^2*x^3 + x^4 + w*x^6 + w*x^7 + x^8 + w^2*x^10 + w^2*x^12 + w^2*x^13 + w*x^14"
+      ],
+      "dual_witness_support": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          30,
+          1
+        ],
+        [
+          33,
+          3
+        ],
+        [
+          35,
+          3
+        ],
+        [
+          60,
+          3
+        ]
+      ],
+      "primal_weight_enumerator": {
+        "0": 1,
+        "44": 90,
+        "46": 855,
+        "48": 8550,
+        "50": 59814,
+        "52": 321795,
+        "54": 1408545,
+        "56": 5193225,
+        "58": 15875415,
+        "60": 39956364,
+        "62": 82807245,
+        "64": 139619520,
+        "66": 190523160,
+        "68": 207794925,
+        "70": 178858692,
+        "72": 119570940,
+        "74": 60942735,
+        "76": 23147280,
+        "78": 6315750,
+        "80": 1186263,
+        "82": 140940,
+        "84": 9450,
+        "86": 225,
+        "88": 45
+      },
+      "dual_low_weights": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 15795,
+        "8": 466695,
+        "9": 12928635,
+        "10": 314734392
+      },
+      "prior_codetables_lb": 6,
+      "prior_codetables_ub": 10,
+      "prior_codetables_modified": "2006-04-03",
+      "prior_codetables_url": "https://www.codetables.de/QECC/QECC.php?q=4&n=90&k=60"
+    }
+  ]
+}
